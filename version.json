@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "game": "hollowcrown",
+  "released": false,
+  "appLatestVersion": "",
+  "appMinVersion": "",
+  "platforms": {
+    "windows": { "url": "", "sha256": "", "bytes": 0 },
+    "android": { "url": "", "sha256": "", "bytes": 0 }
+  }
+}
