@@ -1,5 +1,7 @@
 # Hollowcrown releases
 
+> **Hollowcrown is moving to the browser.** A web version will replace the installers, so no download will be needed. Any existing links keep working until then.
+
 Official downloads for Hollowcrown, a 3D action RPG by Edoxasen Games.
 
 This repository holds release files only:
